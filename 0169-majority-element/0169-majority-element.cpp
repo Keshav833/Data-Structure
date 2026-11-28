@@ -1,14 +1,17 @@
 class Solution {
 public:
     int majorityElement(vector<int>& nums) {
-        int n = nums.size();
-        unordered_map<int,int> mp;
-        for( int i :nums){
-            mp[i]++;
+        int l = nums.size();
+
+        unordered_map<long long,int> hash;
+
+        for( int n :nums){
+            hash[n]++;
         }
-        
-        for( auto x :mp){
-            if( x.second > n/2) return x.first;
+        for( auto x:hash){
+            if( x.second > l/2){
+                return x.first;
+            }
         }
         return -1;
     }

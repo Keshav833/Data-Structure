@@ -1,19 +1,26 @@
 class Solution {
 public:
     int maxProduct(vector<int>& nums) {
-         int maxsum = nums[0];
-         for(int i =0; i < nums.size();i++){
+     int maxi = INT_MIN;
+     int prod = 1;
+     for( int i =0 ; i < nums.size();i++)   {
+        prod *= nums[i];
+        maxi = max( prod , maxi);
+        if( prod ==0){
+            // maxi =1;
+        prod = 1;
 
-            int sum = nums[i];
-            maxsum = max(sum , maxsum);
-           for( int j =i+1 ; j < nums.size();j++){
-             sum *=nums[j];
-             maxsum = max(sum , maxsum);
-           }
-            maxsum = max(sum , maxsum);
-        //    if( )
-         }
-         return maxsum;
+        }
+     }
+     prod = 1;
+     for( int i  =nums.size()-1;i>=0;i--){
+        prod*=nums[i];
+        maxi = max( maxi , prod);
+        if( prod == 0){
+            prod =1;
+        }
+        
+     }
+     return maxi;
     }
-
 };

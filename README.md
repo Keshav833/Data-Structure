@@ -203,12 +203,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0785-is-graph-bipartite](https://github.com/Keshav833/Data-Structure/tree/master/0785-is-graph-bipartite) |
+| [2076-process-restricted-friend-requests](https://github.com/Keshav833/Data-Structure/tree/master/2076-process-restricted-friend-requests) |
 ## Graph Theory
 |  |
 | ------- |
 | [0207-course-schedule](https://github.com/Keshav833/Data-Structure/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/Keshav833/Data-Structure/tree/master/0210-course-schedule-ii) |
 | [0785-is-graph-bipartite](https://github.com/Keshav833/Data-Structure/tree/master/0785-is-graph-bipartite) |
+| [2076-process-restricted-friend-requests](https://github.com/Keshav833/Data-Structure/tree/master/2076-process-restricted-friend-requests) |
 ## Topological Sort
 |  |
 | ------- |

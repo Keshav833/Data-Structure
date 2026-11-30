@@ -27,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0875-koko-eating-bananas](https://github.com/Keshav833/Data-Structure/tree/master/0875-koko-eating-bananas) |
 | [0904-fruit-into-baskets](https://github.com/Keshav833/Data-Structure/tree/master/0904-fruit-into-baskets) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/Keshav833/Data-Structure/tree/master/1011-capacity-to-ship-packages-within-d-days) |
+| [1357-apply-discount-every-n-orders](https://github.com/Keshav833/Data-Structure/tree/master/1357-apply-discount-every-n-orders) |
 | [1482-minimum-number-of-days-to-make-m-bouquets](https://github.com/Keshav833/Data-Structure/tree/master/1482-minimum-number-of-days-to-make-m-bouquets) |
 | [1539-kth-missing-positive-number](https://github.com/Keshav833/Data-Structure/tree/master/1539-kth-missing-positive-number) |
 | [3414-maximum-score-of-non-overlapping-intervals](https://github.com/Keshav833/Data-Structure/tree/master/3414-maximum-score-of-non-overlapping-intervals) |
@@ -62,6 +63,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0438-find-all-anagrams-in-a-string](https://github.com/Keshav833/Data-Structure/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0496-next-greater-element-i](https://github.com/Keshav833/Data-Structure/tree/master/0496-next-greater-element-i) |
 | [0904-fruit-into-baskets](https://github.com/Keshav833/Data-Structure/tree/master/0904-fruit-into-baskets) |
+| [1357-apply-discount-every-n-orders](https://github.com/Keshav833/Data-Structure/tree/master/1357-apply-discount-every-n-orders) |
 | [3483-unique-3-digit-even-numbers](https://github.com/Keshav833/Data-Structure/tree/master/3483-unique-3-digit-even-numbers) |
 | [3934-smallest-unique-subarray](https://github.com/Keshav833/Data-Structure/tree/master/3934-smallest-unique-subarray) |
 ## Sliding Window
@@ -171,6 +173,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0155-min-stack](https://github.com/Keshav833/Data-Structure/tree/master/0155-min-stack) |
 | [0225-implement-stack-using-queues](https://github.com/Keshav833/Data-Structure/tree/master/0225-implement-stack-using-queues) |
+| [1357-apply-discount-every-n-orders](https://github.com/Keshav833/Data-Structure/tree/master/1357-apply-discount-every-n-orders) |
 ## Queue
 |  |
 | ------- |

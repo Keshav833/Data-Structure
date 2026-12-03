@@ -167,6 +167,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0207-course-schedule](https://github.com/Keshav833/Data-Structure/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/Keshav833/Data-Structure/tree/master/0210-course-schedule-ii) |
 | [0785-is-graph-bipartite](https://github.com/Keshav833/Data-Structure/tree/master/0785-is-graph-bipartite) |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Keshav833/Data-Structure/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/Keshav833/Data-Structure/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
 ## Binary Tree
 |  |
@@ -213,6 +214,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0207-course-schedule](https://github.com/Keshav833/Data-Structure/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/Keshav833/Data-Structure/tree/master/0210-course-schedule-ii) |
 | [0785-is-graph-bipartite](https://github.com/Keshav833/Data-Structure/tree/master/0785-is-graph-bipartite) |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Keshav833/Data-Structure/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 ## Union-Find
 |  |
 | ------- |
@@ -224,12 +226,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0207-course-schedule](https://github.com/Keshav833/Data-Structure/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/Keshav833/Data-Structure/tree/master/0210-course-schedule-ii) |
 | [0785-is-graph-bipartite](https://github.com/Keshav833/Data-Structure/tree/master/0785-is-graph-bipartite) |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Keshav833/Data-Structure/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [2076-process-restricted-friend-requests](https://github.com/Keshav833/Data-Structure/tree/master/2076-process-restricted-friend-requests) |
 ## Topological Sort
 |  |
 | ------- |
 | [0207-course-schedule](https://github.com/Keshav833/Data-Structure/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/Keshav833/Data-Structure/tree/master/0210-course-schedule-ii) |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Keshav833/Data-Structure/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 ## Database
 |  |
 | ------- |
@@ -353,4 +357,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0703-kth-largest-element-in-a-stream](https://github.com/Keshav833/Data-Structure/tree/master/0703-kth-largest-element-in-a-stream) |
 | [0933-number-of-recent-calls](https://github.com/Keshav833/Data-Structure/tree/master/0933-number-of-recent-calls) |
+## Directed Acyclic Graph
+|  |
+| ------- |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Keshav833/Data-Structure/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 <!---LeetCode Topics End-->

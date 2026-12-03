@@ -182,12 +182,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0703-kth-largest-element-in-a-stream](https://github.com/Keshav833/Data-Structure/tree/master/0703-kth-largest-element-in-a-stream) |
 | [0705-design-hashset](https://github.com/Keshav833/Data-Structure/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/Keshav833/Data-Structure/tree/master/0706-design-hashmap) |
+| [0933-number-of-recent-calls](https://github.com/Keshav833/Data-Structure/tree/master/0933-number-of-recent-calls) |
 | [1357-apply-discount-every-n-orders](https://github.com/Keshav833/Data-Structure/tree/master/1357-apply-discount-every-n-orders) |
 ## Queue
 |  |
 | ------- |
 | [0225-implement-stack-using-queues](https://github.com/Keshav833/Data-Structure/tree/master/0225-implement-stack-using-queues) |
 | [0387-first-unique-character-in-a-string](https://github.com/Keshav833/Data-Structure/tree/master/0387-first-unique-character-in-a-string) |
+| [0933-number-of-recent-calls](https://github.com/Keshav833/Data-Structure/tree/master/0933-number-of-recent-calls) |
 ## Math
 |  |
 | ------- |
@@ -350,4 +352,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0703-kth-largest-element-in-a-stream](https://github.com/Keshav833/Data-Structure/tree/master/0703-kth-largest-element-in-a-stream) |
+| [0933-number-of-recent-calls](https://github.com/Keshav833/Data-Structure/tree/master/0933-number-of-recent-calls) |
 <!---LeetCode Topics End-->

@@ -22,6 +22,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0496-next-greater-element-i](https://github.com/Keshav833/Data-Structure/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/Keshav833/Data-Structure/tree/master/0503-next-greater-element-ii) |
 | [0705-design-hashset](https://github.com/Keshav833/Data-Structure/tree/master/0705-design-hashset) |
+| [0706-design-hashmap](https://github.com/Keshav833/Data-Structure/tree/master/0706-design-hashmap) |
 | [0735-asteroid-collision](https://github.com/Keshav833/Data-Structure/tree/master/0735-asteroid-collision) |
 | [0739-daily-temperatures](https://github.com/Keshav833/Data-Structure/tree/master/0739-daily-temperatures) |
 | [0746-min-cost-climbing-stairs](https://github.com/Keshav833/Data-Structure/tree/master/0746-min-cost-climbing-stairs) |
@@ -64,6 +65,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0438-find-all-anagrams-in-a-string](https://github.com/Keshav833/Data-Structure/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0496-next-greater-element-i](https://github.com/Keshav833/Data-Structure/tree/master/0496-next-greater-element-i) |
 | [0705-design-hashset](https://github.com/Keshav833/Data-Structure/tree/master/0705-design-hashset) |
+| [0706-design-hashmap](https://github.com/Keshav833/Data-Structure/tree/master/0706-design-hashmap) |
 | [0904-fruit-into-baskets](https://github.com/Keshav833/Data-Structure/tree/master/0904-fruit-into-baskets) |
 | [1357-apply-discount-every-n-orders](https://github.com/Keshav833/Data-Structure/tree/master/1357-apply-discount-every-n-orders) |
 | [3483-unique-3-digit-even-numbers](https://github.com/Keshav833/Data-Structure/tree/master/3483-unique-3-digit-even-numbers) |
@@ -176,6 +178,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0155-min-stack](https://github.com/Keshav833/Data-Structure/tree/master/0155-min-stack) |
 | [0225-implement-stack-using-queues](https://github.com/Keshav833/Data-Structure/tree/master/0225-implement-stack-using-queues) |
 | [0705-design-hashset](https://github.com/Keshav833/Data-Structure/tree/master/0705-design-hashset) |
+| [0706-design-hashmap](https://github.com/Keshav833/Data-Structure/tree/master/0706-design-hashmap) |
 | [1357-apply-discount-every-n-orders](https://github.com/Keshav833/Data-Structure/tree/master/1357-apply-discount-every-n-orders) |
 ## Queue
 |  |
@@ -316,6 +319,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0705-design-hashset](https://github.com/Keshav833/Data-Structure/tree/master/0705-design-hashset) |
+| [0706-design-hashmap](https://github.com/Keshav833/Data-Structure/tree/master/0706-design-hashmap) |
 | [3934-smallest-unique-subarray](https://github.com/Keshav833/Data-Structure/tree/master/3934-smallest-unique-subarray) |
 ## Heap (Priority Queue)
 |  |
@@ -333,4 +337,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0705-design-hashset](https://github.com/Keshav833/Data-Structure/tree/master/0705-design-hashset) |
+| [0706-design-hashmap](https://github.com/Keshav833/Data-Structure/tree/master/0706-design-hashmap) |
 <!---LeetCode Topics End-->

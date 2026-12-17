@@ -35,6 +35,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3414-maximum-score-of-non-overlapping-intervals](https://github.com/Keshav833/Data-Structure/tree/master/3414-maximum-score-of-non-overlapping-intervals) |
 | [3483-unique-3-digit-even-numbers](https://github.com/Keshav833/Data-Structure/tree/master/3483-unique-3-digit-even-numbers) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/Keshav833/Data-Structure/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
+| [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/Keshav833/Data-Structure/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 | [3903-smallest-stable-index-i](https://github.com/Keshav833/Data-Structure/tree/master/3903-smallest-stable-index-i) |
 | [3934-smallest-unique-subarray](https://github.com/Keshav833/Data-Structure/tree/master/3934-smallest-unique-subarray) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/Keshav833/Data-Structure/tree/master/3947-maximum-number-of-items-from-sale-ii) |
@@ -286,6 +287,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3483-unique-3-digit-even-numbers](https://github.com/Keshav833/Data-Structure/tree/master/3483-unique-3-digit-even-numbers) |
+| [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/Keshav833/Data-Structure/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 ## Sorting
 |  |
 | ------- |

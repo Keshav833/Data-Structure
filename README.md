@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/Keshav833/Data-Structure/tree/master/0001-two-sum) |
 | [0018-4sum](https://github.com/Keshav833/Data-Structure/tree/master/0018-4sum) |
 | [0031-next-permutation](https://github.com/Keshav833/Data-Structure/tree/master/0031-next-permutation) |
+| [0042-trapping-rain-water](https://github.com/Keshav833/Data-Structure/tree/master/0042-trapping-rain-water) |
 | [0053-maximum-subarray](https://github.com/Keshav833/Data-Structure/tree/master/0053-maximum-subarray) |
 | [0063-unique-paths-ii](https://github.com/Keshav833/Data-Structure/tree/master/0063-unique-paths-ii) |
 | [0075-sort-colors](https://github.com/Keshav833/Data-Structure/tree/master/0075-sort-colors) |
@@ -84,6 +85,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0042-trapping-rain-water](https://github.com/Keshav833/Data-Structure/tree/master/0042-trapping-rain-water) |
 | [0053-maximum-subarray](https://github.com/Keshav833/Data-Structure/tree/master/0053-maximum-subarray) |
 | [0062-unique-paths](https://github.com/Keshav833/Data-Structure/tree/master/0062-unique-paths) |
 | [0063-unique-paths-ii](https://github.com/Keshav833/Data-Structure/tree/master/0063-unique-paths-ii) |
@@ -126,6 +128,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Stack
 |  |
 | ------- |
+| [0042-trapping-rain-water](https://github.com/Keshav833/Data-Structure/tree/master/0042-trapping-rain-water) |
 | [0084-largest-rectangle-in-histogram](https://github.com/Keshav833/Data-Structure/tree/master/0084-largest-rectangle-in-histogram) |
 | [0155-min-stack](https://github.com/Keshav833/Data-Structure/tree/master/0155-min-stack) |
 | [0224-basic-calculator](https://github.com/Keshav833/Data-Structure/tree/master/0224-basic-calculator) |
@@ -138,6 +141,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Monotonic Stack
 |  |
 | ------- |
+| [0042-trapping-rain-water](https://github.com/Keshav833/Data-Structure/tree/master/0042-trapping-rain-water) |
 | [0084-largest-rectangle-in-histogram](https://github.com/Keshav833/Data-Structure/tree/master/0084-largest-rectangle-in-histogram) |
 | [0496-next-greater-element-i](https://github.com/Keshav833/Data-Structure/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/Keshav833/Data-Structure/tree/master/0503-next-greater-element-ii) |
@@ -148,6 +152,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0018-4sum](https://github.com/Keshav833/Data-Structure/tree/master/0018-4sum) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/Keshav833/Data-Structure/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0031-next-permutation](https://github.com/Keshav833/Data-Structure/tree/master/0031-next-permutation) |
+| [0042-trapping-rain-water](https://github.com/Keshav833/Data-Structure/tree/master/0042-trapping-rain-water) |
 | [0075-sort-colors](https://github.com/Keshav833/Data-Structure/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/Keshav833/Data-Structure/tree/master/0088-merge-sorted-array) |
 | [0189-rotate-array](https://github.com/Keshav833/Data-Structure/tree/master/0189-rotate-array) |

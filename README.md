@@ -23,6 +23,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0238-product-of-array-except-self](https://github.com/Keshav833/Data-Structure/tree/master/0238-product-of-array-except-self) |
 | [0349-intersection-of-two-arrays](https://github.com/Keshav833/Data-Structure/tree/master/0349-intersection-of-two-arrays) |
 | [0410-split-array-largest-sum](https://github.com/Keshav833/Data-Structure/tree/master/0410-split-array-largest-sum) |
+| [0493-reverse-pairs](https://github.com/Keshav833/Data-Structure/tree/master/0493-reverse-pairs) |
 | [0496-next-greater-element-i](https://github.com/Keshav833/Data-Structure/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/Keshav833/Data-Structure/tree/master/0503-next-greater-element-ii) |
 | [0705-design-hashset](https://github.com/Keshav833/Data-Structure/tree/master/0705-design-hashset) |
@@ -49,6 +50,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0162-find-peak-element](https://github.com/Keshav833/Data-Structure/tree/master/0162-find-peak-element) |
 | [0349-intersection-of-two-arrays](https://github.com/Keshav833/Data-Structure/tree/master/0349-intersection-of-two-arrays) |
 | [0410-split-array-largest-sum](https://github.com/Keshav833/Data-Structure/tree/master/0410-split-array-largest-sum) |
+| [0493-reverse-pairs](https://github.com/Keshav833/Data-Structure/tree/master/0493-reverse-pairs) |
 | [0875-koko-eating-bananas](https://github.com/Keshav833/Data-Structure/tree/master/0875-koko-eating-bananas) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/Keshav833/Data-Structure/tree/master/1011-capacity-to-ship-packages-within-d-days) |
 | [1482-minimum-number-of-days-to-make-m-bouquets](https://github.com/Keshav833/Data-Structure/tree/master/1482-minimum-number-of-days-to-make-m-bouquets) |
@@ -324,6 +326,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0053-maximum-subarray](https://github.com/Keshav833/Data-Structure/tree/master/0053-maximum-subarray) |
 | [0169-majority-element](https://github.com/Keshav833/Data-Structure/tree/master/0169-majority-element) |
+| [0493-reverse-pairs](https://github.com/Keshav833/Data-Structure/tree/master/0493-reverse-pairs) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
@@ -378,4 +381,24 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Keshav833/Data-Structure/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+## Binary Indexed Tree
+|  |
+| ------- |
+| [0493-reverse-pairs](https://github.com/Keshav833/Data-Structure/tree/master/0493-reverse-pairs) |
+## Segment Tree
+|  |
+| ------- |
+| [0493-reverse-pairs](https://github.com/Keshav833/Data-Structure/tree/master/0493-reverse-pairs) |
+## Merge Sort
+|  |
+| ------- |
+| [0493-reverse-pairs](https://github.com/Keshav833/Data-Structure/tree/master/0493-reverse-pairs) |
+## Ordered Set
+|  |
+| ------- |
+| [0493-reverse-pairs](https://github.com/Keshav833/Data-Structure/tree/master/0493-reverse-pairs) |
+## Treap
+|  |
+| ------- |
+| [0493-reverse-pairs](https://github.com/Keshav833/Data-Structure/tree/master/0493-reverse-pairs) |
 <!---LeetCode Topics End-->
